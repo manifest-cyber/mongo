@@ -170,8 +170,8 @@ def protobuf_deps():
     if not native.existing_rule("build_bazel_apple_support"):
         http_archive(
             name = "build_bazel_apple_support",
-            sha256 = "c4bb2b7367c484382300aee75be598b92f847896fb31bbd22f3a2346adf66a80",
-            url = "https://github.com/bazelbuild/apple_support/releases/download/1.15.1/apple_support.1.15.1.tar.gz",
+            sha256 = "b8a11db05edebccfc1fb34f05c59cb7f27e91f93aa66cbba4bcbde024dae7b86",
+            url = "https://github.com/bazelbuild/apple_support/releases/download/2.13.0/apple_support.2.13.0.tar.gz",
         )
 
     if not native.existing_rule("rules_kotlin"):
