@@ -72,8 +72,8 @@ system_pip_parse(
 
 http_archive(
     name = "build_bazel_rules_swift",
-    sha256 = "bf2861de6bf75115288468f340b0c4609cc99cc1ccc7668f0f71adfd853eedb3",
-    url = "https://github.com/bazelbuild/rules_swift/releases/download/1.7.1/rules_swift.1.7.1.tar.gz",
+    sha256 = "f83dc7e3a0485ad8f04c69799450aa53cd5ce8b4891784891d10f4ffb9927a5d",
+    url = "https://github.com/bazelbuild/rules_swift/releases/download/4.4.0/rules_swift.4.4.0.tar.gz",
 )
 
 load(
