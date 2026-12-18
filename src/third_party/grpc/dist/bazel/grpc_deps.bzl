@@ -105,11 +105,11 @@ def grpc_deps():
     if "rules_cc" not in native.existing_rules():
         http_archive(
             name = "rules_cc",
-            sha256 = "abc605dd850f813bb37004b77db20106a19311a96b2da1c92b789da529d28fe1",
-            strip_prefix = "rules_cc-0.0.17",
+            sha256 = "ea7344c3751f4dee1487423affa32e7d676095204d55709fcdc27ef78826eda3",
+            strip_prefix = "rules_cc-0.2.30",
             urls = [
-                "https://storage.googleapis.com/grpc-bazel-mirror/github.com/bazelbuild/rules_cc/releases/download/0.0.17/rules_cc-0.0.17.tar.gz",
-                "https://github.com/bazelbuild/rules_cc/releases/download/0.0.17/rules_cc-0.0.17.tar.gz",
+                "https://storage.googleapis.com/grpc-bazel-mirror/github.com/bazelbuild/rules_cc/releases/download/0.2.30/rules_cc-0.2.30.tar.gz",
+                "https://github.com/bazelbuild/rules_cc/releases/download/0.2.30/rules_cc-0.2.30.tar.gz",
             ],
         )
 
