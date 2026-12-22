@@ -56,9 +56,9 @@ def protobuf_deps():
     if not native.existing_rule("bazel_features"):
         http_archive(
             name = "bazel_features",
-            sha256 = "95fb3cfd11466b4cad6565e3647a76f89886d875556a4b827c021525cb2482bb",
-            strip_prefix = "bazel_features-1.10.0",
-            url = "https://github.com/bazel-contrib/bazel_features/releases/download/v1.10.0/bazel_features-v1.10.0.tar.gz",
+            sha256 = "2064f33f3b5be9a9f877107c8e60efeb5b6c3746cc95be1b566939ca0a3e4b80",
+            strip_prefix = "bazel_features-1.58.0",
+            url = "https://github.com/bazel-contrib/bazel_features/releases/download/v1.58.0/bazel_features-v1.58.0.tar.gz",
         )
 
     if not native.existing_rule("bazel_skylib"):
