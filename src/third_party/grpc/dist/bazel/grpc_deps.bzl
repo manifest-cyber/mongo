@@ -296,10 +296,10 @@ def grpc_deps():
     if "build_bazel_apple_support" not in native.existing_rules():
         http_archive(
             name = "build_bazel_apple_support",
-            sha256 = "b53f6491e742549f13866628ddffcc75d1f3b2d6987dc4f14a16b242113c890b",
+            sha256 = "ffa6c61a7d07345525ba299fe328a2ea9cafd146eff4996ad68e63abecd58aaa",
             urls = [
-                "https://storage.googleapis.com/grpc-bazel-mirror/github.com/bazelbuild/apple_support/releases/download/1.17.1/apple_support.1.17.1.tar.gz",
-                "https://github.com/bazelbuild/apple_support/releases/download/1.17.1/apple_support.1.17.1.tar.gz",
+                "https://storage.googleapis.com/grpc-bazel-mirror/github.com/bazelbuild/apple_support/releases/download/2.14.0/apple_support.2.14.0.tar.gz",
+                "https://github.com/bazelbuild/apple_support/releases/download/2.14.0/apple_support.2.14.0.tar.gz",
             ],
         )
 
