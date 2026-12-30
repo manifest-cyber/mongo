@@ -154,10 +154,10 @@ def protobuf_deps():
         http_archive(
             name = "rules_pkg",
             urls = [
-                "https://mirror.bazel.build/github.com/bazelbuild/rules_pkg/releases/download/1.0.1/rules_pkg-1.0.1.tar.gz",
-                "https://github.com/bazelbuild/rules_pkg/releases/download/1.0.1/rules_pkg-1.0.1.tar.gz",
+                "https://mirror.bazel.build/github.com/bazelbuild/rules_pkg/releases/download/1.4.0/rules_pkg-1.4.0.tar.gz",
+                "https://github.com/bazelbuild/rules_pkg/releases/download/1.4.0/rules_pkg-1.4.0.tar.gz",
             ],
-            sha256 = "d20c951960ed77cb7b341c2a59488534e494d5ad1d30c4818c736d57772a9fef",
+            sha256 = "9d4909fbd40a105d92871972910f58359e39cf9cc4e109aca2e2729c8b0cbecc",
         )
 
     if not native.existing_rule("build_bazel_rules_apple"):
